@@ -1,5 +1,24 @@
 export const apps = [
   {
+    name: 'Say It Out - EN for macOS',
+    title: 'Say It Out - EN for macOS',
+    subtitle: 'A dictionary with real voices, built from your lessons',
+    image: 'sayitout-en/mac/lesson.png',
+    imageCaption: '“Should I take an umbrella?” · Speaking practice on Mac · Score 95/100',
+    icon: 'sayitout-en-icon.png',
+    path: '/sayitout-en-mac',
+    description: 'What does a word sound like in conversation? Click a word in a timed audio lesson to hear the person who said it. Replay the whole sentence to hear how the words flow together, then record yourself and compare.',
+    homeFeatures: [
+      'Build your own audio dictionary with words, phrases and original examples.',
+      'Automatically split English recordings into sentences you can replay.',
+      'Slow down a tricky line or set it to repeat while you speak along.',
+      'Hide the English text and reveal letters when you need a hint.',
+      'Check your score and replay your best recording for each sentence.',
+      'Save words and phrases with the sentences you heard them in.',
+      'Mark difficult sentences and revisit them in your daily study plan.'
+    ],
+  },
+  {
     name: 'Say It Out',
     title: 'Learning Sentence By Sentence',
     subtitle: 'Learn - Say It Out',
